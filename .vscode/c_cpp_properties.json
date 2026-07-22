@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [],
+            "cStandard": "gnu99",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "linux-gcc-x64"
+        },
+        {
+            "name": "Kernel (RPi4 aarch64) - TODO: fetch headers first",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/src/linux-headers-6.18.33+rpt-rpi-v8-common/include",
+                "/usr/src/linux-headers-6.18.33+rpt-rpi-v8-common/arch/arm64/include",
+                "/usr/src/linux-headers-6.18.33+rpt-rpi-v8-common/arch/arm64/include/generated",
+                "/usr/src/linux-headers-6.18.33+rpt-rpi-v8-common/arch/arm64/include/uapi"
+            ],
+            "defines": [
+                "__KERNEL__",
+                "MODULE",
+                "__aarch64__"
+            ],
+            "compilerPath": "/usr/bin/aarch64-linux-gnu-gcc",
+            "cStandard": "gnu11",
+            "intelliSenseMode": "linux-gcc-arm64"
+        }
+    ],
+    "version": 4
+}

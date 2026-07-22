@@ -1,0 +1,61 @@
+# Compiled object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+examples/lessons/09_character_driver/test_echo
+
+# Kernel build artifacts
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+*.order
+modules.builtin
+Module.symvers
+*.dtbo
+.tmp_versions/
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Dependency files
+*.d
+
+# Editor and IDE
+*.swp
+*.swo
+*~
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+out/
